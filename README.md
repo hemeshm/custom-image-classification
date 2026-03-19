@@ -35,7 +35,7 @@ The project uses image preprocessing, convolutional neural networks (CNNs), and 
 ```bash
 pip install -r requirements.txt
 
-Run the script
+2. Run the script
 
 Sample Output:
 
